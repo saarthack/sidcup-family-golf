@@ -24,11 +24,11 @@ body::-webkit-scrollbar {
 }
 body::-webkit-scrollbar-thumb {
   background-color: #fff;
-
   border-radius: 50px;
 }
 body {
   overflow-x: hidden;
+  cursor: none;
 }
 #cursor {
   height: 20px;
@@ -37,7 +37,6 @@ body {
   border-radius: 50%;
   position: fixed;
   z-index: 99;
-  transition: all linear 0.1s;
 }
 #cursor-blur {
   height: 500px;
